@@ -1,8 +1,8 @@
 # Expense Tracker
 
-**Автор:** [Вероника Гроо]
+**Автор:** [Лиленко Артем]
 
-**Дата:** [2026-04-28]
+**Дата:** [2026-04-30]
 
 ## Описание программы
 
@@ -81,7 +81,7 @@ expense-tracker/
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [URL вашего репозитория]
+   git clone [[URL вашего репозитория](https://github.com/LilenkoArtem/Expense-Tracker-/blob/main/main.py)]
 
 ---
 
